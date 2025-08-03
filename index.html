@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Battery Status Monitor</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Laptop Battery Status</h1>
+
+        <div class="battery-container">
+            <!-- Battery icon -->
+            <div class="battery">
+                <div class="battery-body">
+                    <div class="battery-level" id="battery-level"></div>
+                </div>
+                <div class="battery-tip"></div>
+            </div>
+
+            <!-- Status info -->
+            <div class="status-info">
+                <p id="percentage">Loading...</p>
+                <p id="charging-status"></p>
+                <p id="discharge-time"></p>
+                <p id="charge-time"></p>
+            </div>
+        </div>
+
+        <div class="details">
+            <h2>Additional Information</h2>
+            <div class="info-grid">
+                <div class="info-item">
+                    <span class="info-label">Battery Health:</span>
+                    <span class="info-value" id="health">-</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Technology:</span>
+                    <span class="info-value" id="technology">-</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Voltage:</span>
+                    <span class="info-value" id="voltage">-</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Cycle Count:</span>
+                    <span class="info-value" id="cycles">-</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
